@@ -1,0 +1,1307 @@
+[
+  {
+    "case": "1024",
+    "tokens": 1024,
+    "picture": "build\\gate-final\\bilder\\synthetic-fa-1024.png",
+    "paths": {
+      "base": {
+        "encode": {
+          "discarded": {
+            "tokens": 1024,
+            "nx": 32,
+            "ny": 32,
+            "ms": 268.0
+          },
+          "runs": [
+            {
+              "tokens": 1024,
+              "nx": 32,
+              "ny": 32,
+              "ms": 267.0
+            },
+            {
+              "tokens": 1024,
+              "nx": 32,
+              "ny": 32,
+              "ms": 267.0
+            },
+            {
+              "tokens": 1024,
+              "nx": 32,
+              "ny": 32,
+              "ms": 267.0
+            }
+          ],
+          "median_ms": 267.0,
+          "pid_mib": null,
+          "device_before_mib": 310,
+          "sampled_device_peak_mib": 1591,
+          "peak_delta_mib": 1281
+        },
+        "profile": {
+          "discarded": {
+            "tokens": 1024,
+            "nx": 32,
+            "ny": 32,
+            "ms": 299.0
+          },
+          "runs": [
+            {
+              "tokens": 1024,
+              "nx": 32,
+              "ny": 32,
+              "ms": 299.0
+            },
+            {
+              "tokens": 1024,
+              "nx": 32,
+              "ny": 32,
+              "ms": 300.0
+            },
+            {
+              "tokens": 1024,
+              "nx": 32,
+              "ny": 32,
+              "ms": 302.0
+            }
+          ],
+          "median_ms": 300.0,
+          "pid_mib": null,
+          "device_before_mib": 310,
+          "sampled_device_peak_mib": 1591,
+          "peak_delta_mib": 1281,
+          "layer_median_ms": null,
+          "attention_median_ms": 185.81,
+          "longest_fa_launch_ms": null,
+          "allocations": []
+        }
+      },
+      "fa0": {
+        "encode": {
+          "discarded": {
+            "tokens": 1024,
+            "nx": 32,
+            "ny": 32,
+            "ms": 266.0
+          },
+          "runs": [
+            {
+              "tokens": 1024,
+              "nx": 32,
+              "ny": 32,
+              "ms": 267.0
+            },
+            {
+              "tokens": 1024,
+              "nx": 32,
+              "ny": 32,
+              "ms": 269.0
+            },
+            {
+              "tokens": 1024,
+              "nx": 32,
+              "ny": 32,
+              "ms": 268.0
+            }
+          ],
+          "median_ms": 268.0,
+          "pid_mib": null,
+          "device_before_mib": 310,
+          "sampled_device_peak_mib": 1591,
+          "peak_delta_mib": 1281
+        },
+        "profile": {
+          "discarded": {
+            "tokens": 1024,
+            "nx": 32,
+            "ny": 32,
+            "ms": 283.0
+          },
+          "runs": [
+            {
+              "tokens": 1024,
+              "nx": 32,
+              "ny": 32,
+              "ms": 283.0
+            },
+            {
+              "tokens": 1024,
+              "nx": 32,
+              "ny": 32,
+              "ms": 283.0
+            },
+            {
+              "tokens": 1024,
+              "nx": 32,
+              "ny": 32,
+              "ms": 284.0
+            }
+          ],
+          "median_ms": 283.0,
+          "pid_mib": null,
+          "device_before_mib": 310,
+          "sampled_device_peak_mib": 1591,
+          "peak_delta_mib": 1281,
+          "layer_median_ms": null,
+          "attention_median_ms": 170.59,
+          "longest_fa_launch_ms": null,
+          "allocations": []
+        }
+      },
+      "fa1": {
+        "encode": {
+          "discarded": {
+            "tokens": 1024,
+            "nx": 32,
+            "ny": 32,
+            "ms": 150.0
+          },
+          "runs": [
+            {
+              "tokens": 1024,
+              "nx": 32,
+              "ny": 32,
+              "ms": 156.0
+            },
+            {
+              "tokens": 1024,
+              "nx": 32,
+              "ny": 32,
+              "ms": 145.0
+            },
+            {
+              "tokens": 1024,
+              "nx": 32,
+              "ny": 32,
+              "ms": 147.0
+            }
+          ],
+          "median_ms": 147.0,
+          "pid_mib": null,
+          "device_before_mib": 310,
+          "sampled_device_peak_mib": 1571,
+          "peak_delta_mib": 1261
+        },
+        "profile": {
+          "discarded": {
+            "tokens": 1024,
+            "nx": 32,
+            "ny": 32,
+            "ms": 149.0
+          },
+          "runs": [
+            {
+              "tokens": 1024,
+              "nx": 32,
+              "ny": 32,
+              "ms": 151.0
+            },
+            {
+              "tokens": 1024,
+              "nx": 32,
+              "ny": 32,
+              "ms": 148.0
+            },
+            {
+              "tokens": 1024,
+              "nx": 32,
+              "ny": 32,
+              "ms": 148.0
+            }
+          ],
+          "median_ms": 148.0,
+          "pid_mib": null,
+          "device_before_mib": 310,
+          "sampled_device_peak_mib": 1571,
+          "peak_delta_mib": 1261,
+          "layer_median_ms": null,
+          "attention_median_ms": 36.52,
+          "longest_fa_launch_ms": null,
+          "allocations": []
+        }
+      }
+    },
+    "compare": [
+      {
+        "a": "fa0",
+        "b": "fa1",
+        "gate": true,
+        "output": "n=1024 nx=32 ny=32 dim=2048 global=0.999991 tokmin=0.997130 tokmean=0.999995 maxabs=0.036441 rel_rms=0.0042049\ntypical token norm in A: 2.113\nworst 1: token 49 (x=17 y=1 of 32x32) cos 0.997130 |A| 1.8173 |B| 1.9847 max|A-B| 0.036441 |A-B| 0.22076\nworst 2: token 580 (x=4 y=18 of 32x32) cos 0.999747 |A| 2.3008 |B| 2.3716 max|A-B| 0.0095678 |A-B| 0.088166\nworst 3: token 695 (x=23 y=21 of 32x32) cos 0.999917 |A| 3.8814 |B| 3.8372 max|A-B| 0.010248 |A-B| 0.066557",
+        "global": 0.999991,
+        "tokmin": 0.99713,
+        "tokmean": 0.999995,
+        "maxabs": 0.036441,
+        "rel_rms": 0.0042049,
+        "passed": true
+      },
+      {
+        "a": "base",
+        "b": "fa0",
+        "gate": false,
+        "output": "n=1024 nx=32 ny=32 dim=2048 global=1.000000 tokmin=1.000000 tokmean=1.000000 maxabs=0 rel_rms=0\ntypical token norm in A: 2.113\nworst 1: token 0 (x=0 y=0 of 32x32) cos 1.000000 |A| 7.7778 |B| 7.7778 max|A-B| 0 |A-B| 0\nworst 2: token 1 (x=1 y=0 of 32x32) cos 1.000000 |A| 2.029 |B| 2.029 max|A-B| 0 |A-B| 0\nworst 3: token 2 (x=2 y=0 of 32x32) cos 1.000000 |A| 1.6496 |B| 1.6496 max|A-B| 0 |A-B| 0",
+        "global": 1.0,
+        "tokmin": 1.0,
+        "tokmean": 1.0,
+        "maxabs": 0.0,
+        "rel_rms": 0.0,
+        "passed": true
+      },
+      {
+        "a": "base",
+        "b": "fa1",
+        "gate": false,
+        "output": "n=1024 nx=32 ny=32 dim=2048 global=0.999991 tokmin=0.997130 tokmean=0.999995 maxabs=0.036441 rel_rms=0.0042049\ntypical token norm in A: 2.113\nworst 1: token 49 (x=17 y=1 of 32x32) cos 0.997130 |A| 1.8173 |B| 1.9847 max|A-B| 0.036441 |A-B| 0.22076\nworst 2: token 580 (x=4 y=18 of 32x32) cos 0.999747 |A| 2.3008 |B| 2.3716 max|A-B| 0.0095678 |A-B| 0.088166\nworst 3: token 695 (x=23 y=21 of 32x32) cos 0.999917 |A| 3.8814 |B| 3.8372 max|A-B| 0.010248 |A-B| 0.066557",
+        "global": 0.999991,
+        "tokmin": 0.99713,
+        "tokmean": 0.999995,
+        "maxabs": 0.036441,
+        "rel_rms": 0.0042049,
+        "passed": true
+      }
+    ]
+  },
+  {
+    "case": "1080p",
+    "tokens": 2040,
+    "picture": "build\\gate-final\\bilder\\synthetic-fa-1080p.png",
+    "paths": {
+      "base": {
+        "encode": {
+          "discarded": {
+            "tokens": 2040,
+            "nx": 60,
+            "ny": 34,
+            "ms": 1035.0
+          },
+          "runs": [
+            {
+              "tokens": 2040,
+              "nx": 60,
+              "ny": 34,
+              "ms": 1037.0
+            },
+            {
+              "tokens": 2040,
+              "nx": 60,
+              "ny": 34,
+              "ms": 1036.0
+            },
+            {
+              "tokens": 2040,
+              "nx": 60,
+              "ny": 34,
+              "ms": 1038.0
+            }
+          ],
+          "median_ms": 1037.0,
+          "pid_mib": null,
+          "device_before_mib": 310,
+          "sampled_device_peak_mib": 1651,
+          "peak_delta_mib": 1341
+        },
+        "profile": {
+          "discarded": {
+            "tokens": 2040,
+            "nx": 60,
+            "ny": 34,
+            "ms": 1091.0
+          },
+          "runs": [
+            {
+              "tokens": 2040,
+              "nx": 60,
+              "ny": 34,
+              "ms": 1153.0
+            },
+            {
+              "tokens": 2040,
+              "nx": 60,
+              "ny": 34,
+              "ms": 1152.0
+            },
+            {
+              "tokens": 2040,
+              "nx": 60,
+              "ny": 34,
+              "ms": 1153.0
+            }
+          ],
+          "median_ms": 1153.0,
+          "pid_mib": null,
+          "device_before_mib": 310,
+          "sampled_device_peak_mib": 1651,
+          "peak_delta_mib": 1341,
+          "layer_median_ms": null,
+          "attention_median_ms": 928.3,
+          "longest_fa_launch_ms": null,
+          "allocations": []
+        }
+      },
+      "fa0": {
+        "encode": {
+          "discarded": {
+            "tokens": 2040,
+            "nx": 60,
+            "ny": 34,
+            "ms": 1039.0
+          },
+          "runs": [
+            {
+              "tokens": 2040,
+              "nx": 60,
+              "ny": 34,
+              "ms": 1038.0
+            },
+            {
+              "tokens": 2040,
+              "nx": 60,
+              "ny": 34,
+              "ms": 1041.0
+            },
+            {
+              "tokens": 2040,
+              "nx": 60,
+              "ny": 34,
+              "ms": 1040.0
+            }
+          ],
+          "median_ms": 1040.0,
+          "pid_mib": null,
+          "device_before_mib": 310,
+          "sampled_device_peak_mib": 1651,
+          "peak_delta_mib": 1341
+        },
+        "profile": {
+          "discarded": {
+            "tokens": 2040,
+            "nx": 60,
+            "ny": 34,
+            "ms": 1152.0
+          },
+          "runs": [
+            {
+              "tokens": 2040,
+              "nx": 60,
+              "ny": 34,
+              "ms": 1152.0
+            },
+            {
+              "tokens": 2040,
+              "nx": 60,
+              "ny": 34,
+              "ms": 1091.0
+            },
+            {
+              "tokens": 2040,
+              "nx": 60,
+              "ny": 34,
+              "ms": 1093.0
+            }
+          ],
+          "median_ms": 1093.0,
+          "pid_mib": null,
+          "device_before_mib": 310,
+          "sampled_device_peak_mib": 1651,
+          "peak_delta_mib": 1341,
+          "layer_median_ms": null,
+          "attention_median_ms": 865.93,
+          "longest_fa_launch_ms": null,
+          "allocations": []
+        }
+      },
+      "fa1": {
+        "encode": {
+          "discarded": {
+            "tokens": 2040,
+            "nx": 60,
+            "ny": 34,
+            "ms": 356.0
+          },
+          "runs": [
+            {
+              "tokens": 2040,
+              "nx": 60,
+              "ny": 34,
+              "ms": 355.0
+            },
+            {
+              "tokens": 2040,
+              "nx": 60,
+              "ny": 34,
+              "ms": 355.0
+            },
+            {
+              "tokens": 2040,
+              "nx": 60,
+              "ny": 34,
+              "ms": 358.0
+            }
+          ],
+          "median_ms": 355.0,
+          "pid_mib": null,
+          "device_before_mib": 310,
+          "sampled_device_peak_mib": 1631,
+          "peak_delta_mib": 1321
+        },
+        "profile": {
+          "discarded": {
+            "tokens": 2040,
+            "nx": 60,
+            "ny": 34,
+            "ms": 358.0
+          },
+          "runs": [
+            {
+              "tokens": 2040,
+              "nx": 60,
+              "ny": 34,
+              "ms": 363.0
+            },
+            {
+              "tokens": 2040,
+              "nx": 60,
+              "ny": 34,
+              "ms": 359.0
+            },
+            {
+              "tokens": 2040,
+              "nx": 60,
+              "ny": 34,
+              "ms": 358.0
+            }
+          ],
+          "median_ms": 359.0,
+          "pid_mib": null,
+          "device_before_mib": 310,
+          "sampled_device_peak_mib": 1631,
+          "peak_delta_mib": 1321,
+          "layer_median_ms": null,
+          "attention_median_ms": 136.05,
+          "longest_fa_launch_ms": null,
+          "allocations": []
+        }
+      }
+    },
+    "compare": [
+      {
+        "a": "fa0",
+        "b": "fa1",
+        "gate": true,
+        "output": "n=2040 nx=60 ny=34 dim=2048 global=0.999997 tokmin=0.999448 tokmean=0.999998 maxabs=0.012726 rel_rms=0.002442\ntypical token norm in A: 2.304\nworst 1: token 1092 (x=12 y=18 of 60x34) cos 0.999448 |A| 1.9833 |B| 1.8473 max|A-B| 0.012726 |A-B| 0.15013\nworst 2: token 1177 (x=37 y=19 of 60x34) cos 0.999660 |A| 0.72275 |B| 0.72395 max|A-B| 0.0021212 |A-B| 0.018911\nworst 3: token 1224 (x=24 y=20 of 60x34) cos 0.999797 |A| 0.80321 |B| 0.81163 max|A-B| 0.0021926 |A-B| 0.018323",
+        "global": 0.999997,
+        "tokmin": 0.999448,
+        "tokmean": 0.999998,
+        "maxabs": 0.012726,
+        "rel_rms": 0.002442,
+        "passed": true
+      },
+      {
+        "a": "base",
+        "b": "fa0",
+        "gate": false,
+        "output": "n=2040 nx=60 ny=34 dim=2048 global=1.000000 tokmin=1.000000 tokmean=1.000000 maxabs=0 rel_rms=0\ntypical token norm in A: 2.304\nworst 1: token 0 (x=0 y=0 of 60x34) cos 1.000000 |A| 11.553 |B| 11.553 max|A-B| 0 |A-B| 0\nworst 2: token 1 (x=1 y=0 of 60x34) cos 1.000000 |A| 4.9766 |B| 4.9766 max|A-B| 0 |A-B| 0\nworst 3: token 2 (x=2 y=0 of 60x34) cos 1.000000 |A| 1.591 |B| 1.591 max|A-B| 0 |A-B| 0",
+        "global": 1.0,
+        "tokmin": 1.0,
+        "tokmean": 1.0,
+        "maxabs": 0.0,
+        "rel_rms": 0.0,
+        "passed": true
+      },
+      {
+        "a": "base",
+        "b": "fa1",
+        "gate": false,
+        "output": "n=2040 nx=60 ny=34 dim=2048 global=0.999997 tokmin=0.999448 tokmean=0.999998 maxabs=0.012726 rel_rms=0.002442\ntypical token norm in A: 2.304\nworst 1: token 1092 (x=12 y=18 of 60x34) cos 0.999448 |A| 1.9833 |B| 1.8473 max|A-B| 0.012726 |A-B| 0.15013\nworst 2: token 1177 (x=37 y=19 of 60x34) cos 0.999660 |A| 0.72275 |B| 0.72395 max|A-B| 0.0021212 |A-B| 0.018911\nworst 3: token 1224 (x=24 y=20 of 60x34) cos 0.999797 |A| 0.80321 |B| 0.81163 max|A-B| 0.0021926 |A-B| 0.018323",
+        "global": 0.999997,
+        "tokmin": 0.999448,
+        "tokmean": 0.999998,
+        "maxabs": 0.012726,
+        "rel_rms": 0.002442,
+        "passed": true
+      }
+    ]
+  },
+  {
+    "case": "4096",
+    "tokens": 4096,
+    "picture": "build\\gate-final\\bilder\\synthetic-fa-4096.png",
+    "paths": {
+      "base": {
+        "encode": {
+          "discarded": {
+            "tokens": 4096,
+            "nx": 64,
+            "ny": 64,
+            "ms": 4229.0
+          },
+          "runs": [
+            {
+              "tokens": 4096,
+              "nx": 64,
+              "ny": 64,
+              "ms": 4232.0
+            },
+            {
+              "tokens": 4096,
+              "nx": 64,
+              "ny": 64,
+              "ms": 4237.0
+            },
+            {
+              "tokens": 4096,
+              "nx": 64,
+              "ny": 64,
+              "ms": 4234.0
+            }
+          ],
+          "median_ms": 4234.0,
+          "pid_mib": null,
+          "device_before_mib": 310,
+          "sampled_device_peak_mib": 1793,
+          "peak_delta_mib": 1483
+        },
+        "profile": {
+          "discarded": {
+            "tokens": 4096,
+            "nx": 64,
+            "ny": 64,
+            "ms": 4345.0
+          },
+          "runs": [
+            {
+              "tokens": 4096,
+              "nx": 64,
+              "ny": 64,
+              "ms": 4348.0
+            },
+            {
+              "tokens": 4096,
+              "nx": 64,
+              "ny": 64,
+              "ms": 4382.0
+            },
+            {
+              "tokens": 4096,
+              "nx": 64,
+              "ny": 64,
+              "ms": 4759.0
+            }
+          ],
+          "median_ms": 4382.0,
+          "pid_mib": null,
+          "device_before_mib": 310,
+          "sampled_device_peak_mib": 1793,
+          "peak_delta_mib": 1483,
+          "layer_median_ms": null,
+          "attention_median_ms": 3923.71,
+          "longest_fa_launch_ms": null,
+          "allocations": []
+        }
+      },
+      "fa0": {
+        "encode": {
+          "discarded": {
+            "tokens": 4096,
+            "nx": 64,
+            "ny": 64,
+            "ms": 4249.0
+          },
+          "runs": [
+            {
+              "tokens": 4096,
+              "nx": 64,
+              "ny": 64,
+              "ms": 4250.0
+            },
+            {
+              "tokens": 4096,
+              "nx": 64,
+              "ny": 64,
+              "ms": 4255.0
+            },
+            {
+              "tokens": 4096,
+              "nx": 64,
+              "ny": 64,
+              "ms": 4252.0
+            }
+          ],
+          "median_ms": 4252.0,
+          "pid_mib": null,
+          "device_before_mib": 310,
+          "sampled_device_peak_mib": 1793,
+          "peak_delta_mib": 1483
+        },
+        "profile": {
+          "discarded": {
+            "tokens": 4096,
+            "nx": 64,
+            "ny": 64,
+            "ms": 4362.0
+          },
+          "runs": [
+            {
+              "tokens": 4096,
+              "nx": 64,
+              "ny": 64,
+              "ms": 4355.0
+            },
+            {
+              "tokens": 4096,
+              "nx": 64,
+              "ny": 64,
+              "ms": 4601.0
+            },
+            {
+              "tokens": 4096,
+              "nx": 64,
+              "ny": 64,
+              "ms": 4358.0
+            }
+          ],
+          "median_ms": 4358.0,
+          "pid_mib": null,
+          "device_before_mib": 310,
+          "sampled_device_peak_mib": 1793,
+          "peak_delta_mib": 1483,
+          "layer_median_ms": null,
+          "attention_median_ms": 3896.89,
+          "longest_fa_launch_ms": null,
+          "allocations": []
+        }
+      },
+      "fa1": {
+        "encode": {
+          "discarded": {
+            "tokens": 4096,
+            "nx": 64,
+            "ny": 64,
+            "ms": 983.0
+          },
+          "runs": [
+            {
+              "tokens": 4096,
+              "nx": 64,
+              "ny": 64,
+              "ms": 980.0
+            },
+            {
+              "tokens": 4096,
+              "nx": 64,
+              "ny": 64,
+              "ms": 982.0
+            },
+            {
+              "tokens": 4096,
+              "nx": 64,
+              "ny": 64,
+              "ms": 983.0
+            }
+          ],
+          "median_ms": 982.0,
+          "pid_mib": null,
+          "device_before_mib": 310,
+          "sampled_device_peak_mib": 1757,
+          "peak_delta_mib": 1447
+        },
+        "profile": {
+          "discarded": {
+            "tokens": 4096,
+            "nx": 64,
+            "ny": 64,
+            "ms": 985.0
+          },
+          "runs": [
+            {
+              "tokens": 4096,
+              "nx": 64,
+              "ny": 64,
+              "ms": 989.0
+            },
+            {
+              "tokens": 4096,
+              "nx": 64,
+              "ny": 64,
+              "ms": 984.0
+            },
+            {
+              "tokens": 4096,
+              "nx": 64,
+              "ny": 64,
+              "ms": 985.0
+            }
+          ],
+          "median_ms": 985.0,
+          "pid_mib": null,
+          "device_before_mib": 310,
+          "sampled_device_peak_mib": 1757,
+          "peak_delta_mib": 1447,
+          "layer_median_ms": null,
+          "attention_median_ms": 525.35,
+          "longest_fa_launch_ms": null,
+          "allocations": []
+        }
+      }
+    },
+    "compare": [
+      {
+        "a": "fa0",
+        "b": "fa1",
+        "gate": true,
+        "output": "n=4096 nx=64 ny=64 dim=2048 global=0.999998 tokmin=0.999724 tokmean=0.999998 maxabs=0.016654 rel_rms=0.0020825\ntypical token norm in A: 2.602\nworst 1: token 1316 (x=36 y=20 of 64x64) cos 0.999724 |A| 3.2256 |B| 3.1599 max|A-B| 0.016654 |A-B| 0.099733\nworst 2: token 3587 (x=3 y=56 of 64x64) cos 0.999825 |A| 1.9655 |B| 1.9625 max|A-B| 0.0070944 |A-B| 0.036879\nworst 3: token 2609 (x=49 y=40 of 64x64) cos 0.999846 |A| 1.1744 |B| 1.1648 max|A-B| 0.0027906 |A-B| 0.022647",
+        "global": 0.999998,
+        "tokmin": 0.999724,
+        "tokmean": 0.999998,
+        "maxabs": 0.016654,
+        "rel_rms": 0.0020825,
+        "passed": true
+      },
+      {
+        "a": "base",
+        "b": "fa0",
+        "gate": false,
+        "output": "n=4096 nx=64 ny=64 dim=2048 global=1.000000 tokmin=1.000000 tokmean=1.000000 maxabs=0 rel_rms=0\ntypical token norm in A: 2.602\nworst 1: token 0 (x=0 y=0 of 64x64) cos 1.000000 |A| 12.54 |B| 12.54 max|A-B| 0 |A-B| 0\nworst 2: token 1 (x=1 y=0 of 64x64) cos 1.000000 |A| 5.1456 |B| 5.1456 max|A-B| 0 |A-B| 0\nworst 3: token 2 (x=2 y=0 of 64x64) cos 1.000000 |A| 1.851 |B| 1.851 max|A-B| 0 |A-B| 0",
+        "global": 1.0,
+        "tokmin": 1.0,
+        "tokmean": 1.0,
+        "maxabs": 0.0,
+        "rel_rms": 0.0,
+        "passed": true
+      },
+      {
+        "a": "base",
+        "b": "fa1",
+        "gate": false,
+        "output": "n=4096 nx=64 ny=64 dim=2048 global=0.999998 tokmin=0.999724 tokmean=0.999998 maxabs=0.016654 rel_rms=0.0020825\ntypical token norm in A: 2.602\nworst 1: token 1316 (x=36 y=20 of 64x64) cos 0.999724 |A| 3.2256 |B| 3.1599 max|A-B| 0.016654 |A-B| 0.099733\nworst 2: token 3587 (x=3 y=56 of 64x64) cos 0.999825 |A| 1.9655 |B| 1.9625 max|A-B| 0.0070944 |A-B| 0.036879\nworst 3: token 2609 (x=49 y=40 of 64x64) cos 0.999846 |A| 1.1744 |B| 1.1648 max|A-B| 0.0027906 |A-B| 0.022647",
+        "global": 0.999998,
+        "tokmin": 0.999724,
+        "tokmean": 0.999998,
+        "maxabs": 0.016654,
+        "rel_rms": 0.0020825,
+        "passed": true
+      }
+    ]
+  },
+  {
+    "case": "8192",
+    "tokens": 8192,
+    "picture": "build\\gate-final\\bilder\\synthetic-fa-8192.png",
+    "paths": {
+      "base": {
+        "encode": {
+          "discarded": {
+            "tokens": 8192,
+            "nx": 128,
+            "ny": 64,
+            "ms": 11061.0
+          },
+          "runs": [
+            {
+              "tokens": 8192,
+              "nx": 128,
+              "ny": 64,
+              "ms": 11057.0
+            },
+            {
+              "tokens": 8192,
+              "nx": 128,
+              "ny": 64,
+              "ms": 11054.0
+            },
+            {
+              "tokens": 8192,
+              "nx": 128,
+              "ny": 64,
+              "ms": 11047.0
+            }
+          ],
+          "median_ms": 11054.0,
+          "pid_mib": null,
+          "device_before_mib": 310,
+          "sampled_device_peak_mib": 3037,
+          "peak_delta_mib": 2727
+        },
+        "profile": {
+          "discarded": {
+            "tokens": 8192,
+            "nx": 128,
+            "ny": 64,
+            "ms": 11161.0
+          },
+          "runs": [
+            {
+              "tokens": 8192,
+              "nx": 128,
+              "ny": 64,
+              "ms": 11076.0
+            },
+            {
+              "tokens": 8192,
+              "nx": 128,
+              "ny": 64,
+              "ms": 11075.0
+            },
+            {
+              "tokens": 8192,
+              "nx": 128,
+              "ny": 64,
+              "ms": 11080.0
+            }
+          ],
+          "median_ms": 11076.0,
+          "pid_mib": null,
+          "device_before_mib": 310,
+          "sampled_device_peak_mib": 3037,
+          "peak_delta_mib": 2727,
+          "layer_median_ms": null,
+          "attention_median_ms": 10155.37,
+          "longest_fa_launch_ms": null,
+          "allocations": []
+        }
+      },
+      "fa0": {
+        "encode": {
+          "discarded": {
+            "tokens": 8192,
+            "nx": 128,
+            "ny": 64,
+            "ms": 11075.0
+          },
+          "runs": [
+            {
+              "tokens": 8192,
+              "nx": 128,
+              "ny": 64,
+              "ms": 11064.0
+            },
+            {
+              "tokens": 8192,
+              "nx": 128,
+              "ny": 64,
+              "ms": 11064.0
+            },
+            {
+              "tokens": 8192,
+              "nx": 128,
+              "ny": 64,
+              "ms": 11065.0
+            }
+          ],
+          "median_ms": 11064.0,
+          "pid_mib": null,
+          "device_before_mib": 310,
+          "sampled_device_peak_mib": 3037,
+          "peak_delta_mib": 2727
+        },
+        "profile": {
+          "discarded": {
+            "tokens": 8192,
+            "nx": 128,
+            "ny": 64,
+            "ms": 11091.0
+          },
+          "runs": [
+            {
+              "tokens": 8192,
+              "nx": 128,
+              "ny": 64,
+              "ms": 11077.0
+            },
+            {
+              "tokens": 8192,
+              "nx": 128,
+              "ny": 64,
+              "ms": 11087.0
+            },
+            {
+              "tokens": 8192,
+              "nx": 128,
+              "ny": 64,
+              "ms": 11078.0
+            }
+          ],
+          "median_ms": 11078.0,
+          "pid_mib": null,
+          "device_before_mib": 310,
+          "sampled_device_peak_mib": 3037,
+          "peak_delta_mib": 2727,
+          "layer_median_ms": null,
+          "attention_median_ms": 10153.54,
+          "longest_fa_launch_ms": null,
+          "allocations": []
+        }
+      },
+      "fa1": {
+        "encode": {
+          "discarded": {
+            "tokens": 8192,
+            "nx": 128,
+            "ny": 64,
+            "ms": 2996.0
+          },
+          "runs": [
+            {
+              "tokens": 8192,
+              "nx": 128,
+              "ny": 64,
+              "ms": 3001.0
+            },
+            {
+              "tokens": 8192,
+              "nx": 128,
+              "ny": 64,
+              "ms": 3000.0
+            },
+            {
+              "tokens": 8192,
+              "nx": 128,
+              "ny": 64,
+              "ms": 3001.0
+            }
+          ],
+          "median_ms": 3001.0,
+          "pid_mib": null,
+          "device_before_mib": 310,
+          "sampled_device_peak_mib": 2009,
+          "peak_delta_mib": 1699
+        },
+        "profile": {
+          "discarded": {
+            "tokens": 8192,
+            "nx": 128,
+            "ny": 64,
+            "ms": 3003.0
+          },
+          "runs": [
+            {
+              "tokens": 8192,
+              "nx": 128,
+              "ny": 64,
+              "ms": 3003.0
+            },
+            {
+              "tokens": 8192,
+              "nx": 128,
+              "ny": 64,
+              "ms": 3005.0
+            },
+            {
+              "tokens": 8192,
+              "nx": 128,
+              "ny": 64,
+              "ms": 3010.0
+            }
+          ],
+          "median_ms": 3005.0,
+          "pid_mib": null,
+          "device_before_mib": 310,
+          "sampled_device_peak_mib": 2009,
+          "peak_delta_mib": 1699,
+          "layer_median_ms": null,
+          "attention_median_ms": 2082.75,
+          "longest_fa_launch_ms": null,
+          "allocations": []
+        }
+      }
+    },
+    "compare": [
+      {
+        "a": "fa0",
+        "b": "fa1",
+        "gate": true,
+        "output": "n=8192 nx=128 ny=64 dim=2048 global=0.999993 tokmin=0.993688 tokmean=0.999997 maxabs=0.09991 rel_rms=0.0037914\ntypical token norm in A: 2.703\nworst 1: token 5013 (x=21 y=39 of 128x64) cos 0.993688 |A| 4.1435 |B| 3.5216 max|A-B| 0.09991 |A-B| 0.75563\nworst 2: token 6168 (x=24 y=48 of 128x64) cos 0.998090 |A| 1.011 |B| 0.9628 max|A-B| 0.0087355 |A-B| 0.077698\nworst 3: token 5866 (x=106 y=45 of 128x64) cos 0.999438 |A| 2.2647 |B| 2.3391 max|A-B| 0.010943 |A-B| 0.10715",
+        "global": 0.999993,
+        "tokmin": 0.993688,
+        "tokmean": 0.999997,
+        "maxabs": 0.09991,
+        "rel_rms": 0.0037914,
+        "passed": true
+      },
+      {
+        "a": "base",
+        "b": "fa0",
+        "gate": false,
+        "output": "n=8192 nx=128 ny=64 dim=2048 global=1.000000 tokmin=1.000000 tokmean=1.000000 maxabs=0 rel_rms=0\ntypical token norm in A: 2.703\nworst 1: token 0 (x=0 y=0 of 128x64) cos 1.000000 |A| 12.597 |B| 12.597 max|A-B| 0 |A-B| 0\nworst 2: token 1 (x=1 y=0 of 128x64) cos 1.000000 |A| 8.9301 |B| 8.9301 max|A-B| 0 |A-B| 0\nworst 3: token 2 (x=2 y=0 of 128x64) cos 1.000000 |A| 3.8999 |B| 3.8999 max|A-B| 0 |A-B| 0",
+        "global": 1.0,
+        "tokmin": 1.0,
+        "tokmean": 1.0,
+        "maxabs": 0.0,
+        "rel_rms": 0.0,
+        "passed": true
+      },
+      {
+        "a": "base",
+        "b": "fa1",
+        "gate": false,
+        "output": "n=8192 nx=128 ny=64 dim=2048 global=0.999993 tokmin=0.993688 tokmean=0.999997 maxabs=0.09991 rel_rms=0.0037914\ntypical token norm in A: 2.703\nworst 1: token 5013 (x=21 y=39 of 128x64) cos 0.993688 |A| 4.1435 |B| 3.5216 max|A-B| 0.09991 |A-B| 0.75563\nworst 2: token 6168 (x=24 y=48 of 128x64) cos 0.998090 |A| 1.011 |B| 0.9628 max|A-B| 0.0087355 |A-B| 0.077698\nworst 3: token 5866 (x=106 y=45 of 128x64) cos 0.999438 |A| 2.2647 |B| 2.3391 max|A-B| 0.010943 |A-B| 0.10715",
+        "global": 0.999993,
+        "tokmin": 0.993688,
+        "tokmean": 0.999997,
+        "maxabs": 0.09991,
+        "rel_rms": 0.0037914,
+        "passed": true
+      }
+    ]
+  },
+  {
+    "case": "16384",
+    "tokens": 16384,
+    "picture": "build\\gate-final\\bilder\\synthetic-fa-16384.png",
+    "paths": {
+      "base": {
+        "encode": {
+          "discarded": {
+            "tokens": 16384,
+            "nx": 128,
+            "ny": 128,
+            "ms": 42380.0
+          },
+          "runs": [
+            {
+              "tokens": 16384,
+              "nx": 128,
+              "ny": 128,
+              "ms": 42368.0
+            },
+            {
+              "tokens": 16384,
+              "nx": 128,
+              "ny": 128,
+              "ms": 42352.0
+            },
+            {
+              "tokens": 16384,
+              "nx": 128,
+              "ny": 128,
+              "ms": 42376.0
+            }
+          ],
+          "median_ms": 42368.0,
+          "pid_mib": null,
+          "device_before_mib": 310,
+          "sampled_device_peak_mib": 3541,
+          "peak_delta_mib": 3231
+        },
+        "profile": {
+          "discarded": {
+            "tokens": 16384,
+            "nx": 128,
+            "ny": 128,
+            "ms": 42683.0
+          },
+          "runs": [
+            {
+              "tokens": 16384,
+              "nx": 128,
+              "ny": 128,
+              "ms": 42685.0
+            },
+            {
+              "tokens": 16384,
+              "nx": 128,
+              "ny": 128,
+              "ms": 42706.0
+            },
+            {
+              "tokens": 16384,
+              "nx": 128,
+              "ny": 128,
+              "ms": 42701.0
+            }
+          ],
+          "median_ms": 42701.0,
+          "pid_mib": null,
+          "device_before_mib": 310,
+          "sampled_device_peak_mib": 3541,
+          "peak_delta_mib": 3231,
+          "layer_median_ms": null,
+          "attention_median_ms": 40786.44,
+          "longest_fa_launch_ms": null,
+          "allocations": []
+        }
+      },
+      "fa0": {
+        "encode": {
+          "discarded": {
+            "tokens": 16384,
+            "nx": 128,
+            "ny": 128,
+            "ms": 42371.0
+          },
+          "runs": [
+            {
+              "tokens": 16384,
+              "nx": 128,
+              "ny": 128,
+              "ms": 42371.0
+            },
+            {
+              "tokens": 16384,
+              "nx": 128,
+              "ny": 128,
+              "ms": 42360.0
+            },
+            {
+              "tokens": 16384,
+              "nx": 128,
+              "ny": 128,
+              "ms": 42365.0
+            }
+          ],
+          "median_ms": 42365.0,
+          "pid_mib": null,
+          "device_before_mib": 310,
+          "sampled_device_peak_mib": 3541,
+          "peak_delta_mib": 3231
+        },
+        "profile": {
+          "discarded": {
+            "tokens": 16384,
+            "nx": 128,
+            "ny": 128,
+            "ms": 42420.0
+          },
+          "runs": [
+            {
+              "tokens": 16384,
+              "nx": 128,
+              "ny": 128,
+              "ms": 42444.0
+            },
+            {
+              "tokens": 16384,
+              "nx": 128,
+              "ny": 128,
+              "ms": 42462.0
+            },
+            {
+              "tokens": 16384,
+              "nx": 128,
+              "ny": 128,
+              "ms": 42460.0
+            }
+          ],
+          "median_ms": 42460.0,
+          "pid_mib": null,
+          "device_before_mib": 310,
+          "sampled_device_peak_mib": 3541,
+          "peak_delta_mib": 3231,
+          "layer_median_ms": null,
+          "attention_median_ms": 40619.84,
+          "longest_fa_launch_ms": null,
+          "allocations": []
+        }
+      },
+      "fa1": {
+        "encode": {
+          "discarded": {
+            "tokens": 16384,
+            "nx": 128,
+            "ny": 128,
+            "ms": 10266.0
+          },
+          "runs": [
+            {
+              "tokens": 16384,
+              "nx": 128,
+              "ny": 128,
+              "ms": 10264.0
+            },
+            {
+              "tokens": 16384,
+              "nx": 128,
+              "ny": 128,
+              "ms": 10264.0
+            },
+            {
+              "tokens": 16384,
+              "nx": 128,
+              "ny": 128,
+              "ms": 10258.0
+            }
+          ],
+          "median_ms": 10264.0,
+          "pid_mib": null,
+          "device_before_mib": 310,
+          "sampled_device_peak_mib": 2513,
+          "peak_delta_mib": 2203
+        },
+        "profile": {
+          "discarded": {
+            "tokens": 16384,
+            "nx": 128,
+            "ny": 128,
+            "ms": 10290.0
+          },
+          "runs": [
+            {
+              "tokens": 16384,
+              "nx": 128,
+              "ny": 128,
+              "ms": 10269.0
+            },
+            {
+              "tokens": 16384,
+              "nx": 128,
+              "ny": 128,
+              "ms": 10262.0
+            },
+            {
+              "tokens": 16384,
+              "nx": 128,
+              "ny": 128,
+              "ms": 10260.0
+            }
+          ],
+          "median_ms": 10262.0,
+          "pid_mib": null,
+          "device_before_mib": 310,
+          "sampled_device_peak_mib": 2513,
+          "peak_delta_mib": 2203,
+          "layer_median_ms": null,
+          "attention_median_ms": 8428.89,
+          "longest_fa_launch_ms": null,
+          "allocations": []
+        }
+      }
+    },
+    "compare": [
+      {
+        "a": "fa0",
+        "b": "fa1",
+        "gate": true,
+        "output": "n=16384 nx=128 ny=128 dim=2048 global=0.999988 tokmin=0.974672 tokmean=0.999993 maxabs=0.14383 rel_rms=0.0049093\ntypical token norm in A: 2.919\nworst 1: token 6166 (x=22 y=48 of 128x128) cos 0.974672 |A| 4.4611 |B| 4.0401 max|A-B| 0.14383 |A-B| 1.0441\nworst 2: token 10833 (x=81 y=84 of 128x128) cos 0.996220 |A| 3.0654 |B| 3.1253 max|A-B| 0.037667 |A-B| 0.27569\nworst 3: token 15072 (x=96 y=117 of 128x128) cos 0.996430 |A| 2.3846 |B| 2.6118 max|A-B| 0.037194 |A-B| 0.30998",
+        "global": 0.999988,
+        "tokmin": 0.974672,
+        "tokmean": 0.999993,
+        "maxabs": 0.14383,
+        "rel_rms": 0.0049093,
+        "passed": true
+      },
+      {
+        "a": "base",
+        "b": "fa0",
+        "gate": false,
+        "output": "n=16384 nx=128 ny=128 dim=2048 global=1.000000 tokmin=1.000000 tokmean=1.000000 maxabs=0 rel_rms=0\ntypical token norm in A: 2.919\nworst 1: token 0 (x=0 y=0 of 128x128) cos 1.000000 |A| 12.54 |B| 12.54 max|A-B| 0 |A-B| 0\nworst 2: token 1 (x=1 y=0 of 128x128) cos 1.000000 |A| 12.077 |B| 12.077 max|A-B| 0 |A-B| 0\nworst 3: token 2 (x=2 y=0 of 128x128) cos 1.000000 |A| 6.8863 |B| 6.8863 max|A-B| 0 |A-B| 0",
+        "global": 1.0,
+        "tokmin": 1.0,
+        "tokmean": 1.0,
+        "maxabs": 0.0,
+        "rel_rms": 0.0,
+        "passed": true
+      },
+      {
+        "a": "base",
+        "b": "fa1",
+        "gate": false,
+        "output": "n=16384 nx=128 ny=128 dim=2048 global=0.999988 tokmin=0.974672 tokmean=0.999993 maxabs=0.14383 rel_rms=0.0049093\ntypical token norm in A: 2.919\nworst 1: token 6166 (x=22 y=48 of 128x128) cos 0.974672 |A| 4.4611 |B| 4.0401 max|A-B| 0.14383 |A-B| 1.0441\nworst 2: token 10833 (x=81 y=84 of 128x128) cos 0.996220 |A| 3.0654 |B| 3.1253 max|A-B| 0.037667 |A-B| 0.27569\nworst 3: token 15072 (x=96 y=117 of 128x128) cos 0.996430 |A| 2.3846 |B| 2.6118 max|A-B| 0.037194 |A-B| 0.30998",
+        "global": 0.999988,
+        "tokmin": 0.974672,
+        "tokmean": 0.999993,
+        "maxabs": 0.14383,
+        "rel_rms": 0.0049093,
+        "passed": true
+      }
+    ]
+  }
+]

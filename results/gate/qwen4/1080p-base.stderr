@@ -1,0 +1,2 @@
+strata-vision: own tower (qwen3vl_merger, 27 layers, width 1152) loaded in 0.5 s, on the GPU
+strata-vision: warmed up at 2025 image tokens in 1.5 s, 1014 MiB of GPU memory

@@ -1,0 +1,30 @@
+case=1024 path=base encode_ms=267.0
+case=1024 path=fa0 encode_ms=268.0
+case=1024 path=fa1 encode_ms=147.0
+case=1024 fa0 vs fa1: n=1024 nx=32 ny=32 dim=2048 global=0.999991 tokmin=0.997130 tokmean=0.999995 maxabs=0.036441 rel_rms=0.0042049
+case=1024 base vs fa0: n=1024 nx=32 ny=32 dim=2048 global=1.000000 tokmin=1.000000 tokmean=1.000000 maxabs=0 rel_rms=0
+case=1024 base vs fa1: n=1024 nx=32 ny=32 dim=2048 global=0.999991 tokmin=0.997130 tokmean=0.999995 maxabs=0.036441 rel_rms=0.0042049
+case=1080p path=base encode_ms=1037.0
+case=1080p path=fa0 encode_ms=1040.0
+case=1080p path=fa1 encode_ms=355.0
+case=1080p fa0 vs fa1: n=2040 nx=60 ny=34 dim=2048 global=0.999997 tokmin=0.999448 tokmean=0.999998 maxabs=0.012726 rel_rms=0.002442
+case=1080p base vs fa0: n=2040 nx=60 ny=34 dim=2048 global=1.000000 tokmin=1.000000 tokmean=1.000000 maxabs=0 rel_rms=0
+case=1080p base vs fa1: n=2040 nx=60 ny=34 dim=2048 global=0.999997 tokmin=0.999448 tokmean=0.999998 maxabs=0.012726 rel_rms=0.002442
+case=4096 path=base encode_ms=4234.0
+case=4096 path=fa0 encode_ms=4252.0
+case=4096 path=fa1 encode_ms=982.0
+case=4096 fa0 vs fa1: n=4096 nx=64 ny=64 dim=2048 global=0.999998 tokmin=0.999724 tokmean=0.999998 maxabs=0.016654 rel_rms=0.0020825
+case=4096 base vs fa0: n=4096 nx=64 ny=64 dim=2048 global=1.000000 tokmin=1.000000 tokmean=1.000000 maxabs=0 rel_rms=0
+case=4096 base vs fa1: n=4096 nx=64 ny=64 dim=2048 global=0.999998 tokmin=0.999724 tokmean=0.999998 maxabs=0.016654 rel_rms=0.0020825
+case=8192 path=base encode_ms=11054.0
+case=8192 path=fa0 encode_ms=11064.0
+case=8192 path=fa1 encode_ms=3001.0
+case=8192 fa0 vs fa1: n=8192 nx=128 ny=64 dim=2048 global=0.999993 tokmin=0.993688 tokmean=0.999997 maxabs=0.09991 rel_rms=0.0037914
+case=8192 base vs fa0: n=8192 nx=128 ny=64 dim=2048 global=1.000000 tokmin=1.000000 tokmean=1.000000 maxabs=0 rel_rms=0
+case=8192 base vs fa1: n=8192 nx=128 ny=64 dim=2048 global=0.999993 tokmin=0.993688 tokmean=0.999997 maxabs=0.09991 rel_rms=0.0037914
+case=16384 path=base encode_ms=42368.0
+case=16384 path=fa0 encode_ms=42365.0
+case=16384 path=fa1 encode_ms=10264.0
+case=16384 fa0 vs fa1: n=16384 nx=128 ny=128 dim=2048 global=0.999988 tokmin=0.974672 tokmean=0.999993 maxabs=0.14383 rel_rms=0.0049093
+case=16384 base vs fa0: n=16384 nx=128 ny=128 dim=2048 global=1.000000 tokmin=1.000000 tokmean=1.000000 maxabs=0 rel_rms=0
+case=16384 base vs fa1: n=16384 nx=128 ny=128 dim=2048 global=0.999988 tokmin=0.974672 tokmean=0.999993 maxabs=0.14383 rel_rms=0.0049093

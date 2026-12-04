@@ -1,0 +1,42 @@
+== own-test
+ERR cannot load the vision encoder /nonexistent/strata-own-test-mmproj.gguf (cannot open /nonexistent/strata-own-test-mmproj.gguf)
+strata-vision-own-test: ok
+exit 0
+== own-test mmproj
+ERR cannot load the vision encoder /nonexistent/strata-own-test-mmproj.gguf (cannot open /nonexistent/strata-own-test-mmproj.gguf)
+models\qwen4\mmproj-F16.gguf: qwen3vl_merger layers 27 width 1152 heads 16 (head 72) ffn 4304 patch 16 merge 2 pos grid 48 (image 768) out 2048 eps 1e-06 taps 2 deepstack 0 supported yes
+strata-vision-own-test: ok
+exit 0
+== cpu-test
+cpu: sse41 1 avx 1 avx2 1 fma 1 f16c 1 avx512 0; best tier avx2
+tier scalar (tile 4 x 8)
+tier sse41 (tile 6 x 8)
+tier avx (tile 6 x 16)
+tier avx2 (tile 6 x 16)
+all passed
+exit 0
+== prep-check
+own_prep_check: self-checks ok
+exit 0
+== resize-vectors
+ok   smart_resize: 44 vectors
+ok   pad    g100x37   100x37 -> 112x112
+ok   resize g100x37   100x37 -> 224x64
+ok   resize g100x37   100x37 -> 50x19
+ok   resize g1x40     1x40 -> 28x56
+ok   resize g2x2      2x2 -> 28x28
+ok   pad    g2x2      2x2 -> 56x56
+ok   pad    g300x200  300x200 -> 224x224
+ok   resize g300x200  300x200 -> 448x320
+ok   resize g300x200  300x200 -> 96x64
+ok   pad    g37x100   37x100 -> 112x112
+ok   resize g37x100   37x100 -> 64x160
+ok   resize g517x389  517x389 -> 1024x768
+ok   resize g517x389  517x389 -> 224x224
+ok   pad    g517x389  517x389 -> 448x336
+ok   resize g64x48    64x48 -> 128x96
+ok   resize g64x48    64x48 -> 32x24
+ok   pad    g64x48    64x48 -> 64x64
+ok   identity / alias checks
+PASSED (17 picture cases, 0 failure(s))
+exit 0

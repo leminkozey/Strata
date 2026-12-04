@@ -1,0 +1,170 @@
+== qwen4 winzig-64
+build\korpus\dump\qwen4\winzig-64\L0.bin: n=36 heads=16 hd=72 (no error)
+  reader     rel_rms 3.947e-04  tokmin 0.999999776  worst head row 1.859e-03  shrink +4.52e-05
+  old        rel_rms 3.672e-04  tokmin 0.999999776  worst head row 1.909e-03  shrink +2.67e-05
+  numerics   rel_rms 6.103e-05  tokmin 0.999999997  worst head row 3.417e-04  shrink +1.10e-07
+  final      rel_rms 6.103e-05  tokmin 0.999999997  worst head row 3.417e-04  shrink +1.10e-07
+build\korpus\dump\qwen4\winzig-64\L13.bin: n=36 heads=16 hd=72 (no error)
+  reader     rel_rms 3.225e-04  tokmin 0.999999901  worst head row 1.547e-03  shrink -4.72e-06
+  old        rel_rms 3.077e-04  tokmin 0.999999912  worst head row 1.372e-03  shrink -1.16e-05
+  numerics   rel_rms 7.602e-05  tokmin 0.999999995  worst head row 2.312e-04  shrink -1.37e-06
+  final      rel_rms 7.602e-05  tokmin 0.999999995  worst head row 2.312e-04  shrink -1.37e-06
+build\korpus\dump\qwen4\winzig-64\L26.bin: n=36 heads=16 hd=72 (no error)
+  reader     rel_rms 3.727e-04  tokmin 0.999999805  worst head row 1.950e-03  shrink +2.57e-06
+  old        rel_rms 3.657e-04  tokmin 0.999999785  worst head row 1.923e-03  shrink -6.70e-06
+  numerics   rel_rms 6.304e-05  tokmin 0.999999995  worst head row 2.162e-04  shrink +7.02e-07
+  final      rel_rms 6.304e-05  tokmin 0.999999995  worst head row 2.162e-04  shrink +7.02e-07
+
+== qwen4 schach-32
+build\korpus\dump\qwen4\schach-32\L0.bin: n=4096 heads=16 hd=72 (no error)
+  reader     rel_rms 1.293e-04  tokmin 0.999999941  worst head row 2.315e-03  shrink -2.63e-05
+  old        rel_rms 1.243e-04  tokmin 0.999999955  worst head row 2.362e-03  shrink -1.91e-05
+  numerics   rel_rms 2.716e-05  tokmin 0.999999998  worst head row 4.059e-04  shrink -2.60e-07
+  final      rel_rms 2.716e-05  tokmin 0.999999998  worst head row 4.059e-04  shrink -2.60e-07
+build\korpus\dump\qwen4\schach-32\L13.bin: n=4096 heads=16 hd=72 (no error)
+  reader     rel_rms 2.417e-04  tokmin 0.999999663  worst head row 2.306e-03  shrink -2.93e-05
+  old        rel_rms 2.370e-04  tokmin 0.999999695  worst head row 2.242e-03  shrink -2.77e-05
+  numerics   rel_rms 2.812e-05  tokmin 0.999999996  worst head row 2.540e-04  shrink -5.09e-07
+  final      rel_rms 2.812e-05  tokmin 0.999999996  worst head row 2.540e-04  shrink -5.09e-07
+build\korpus\dump\qwen4\schach-32\L26.bin: n=4096 heads=16 hd=72 (no error)
+  reader     rel_rms 3.868e-04  tokmin 0.999998963  worst head row 5.594e-03  shrink -2.33e-05
+  old        rel_rms 3.754e-04  tokmin 0.999998986  worst head row 5.427e-03  shrink -1.85e-05
+  numerics   rel_rms 4.177e-05  tokmin 0.999999995  worst head row 3.343e-04  shrink -7.75e-07
+  final      rel_rms 4.177e-05  tokmin 0.999999995  worst head row 3.343e-04  shrink -7.75e-07
+
+== qwen4 code-dunkel
+build\korpus\dump\qwen4\code-dunkel\L0.bin: n=6200 heads=16 hd=72 (no error)
+  reader     rel_rms 1.955e-04  tokmin 0.999999407  worst head row 2.492e-03  shrink -5.79e-05
+  old        rel_rms 1.852e-04  tokmin 0.999999482  worst head row 2.474e-03  shrink -5.23e-05
+  numerics   rel_rms 2.246e-05  tokmin 0.999999998  worst head row 2.593e-04  shrink -5.28e-07
+  final      rel_rms 2.246e-05  tokmin 0.999999998  worst head row 2.593e-04  shrink -5.28e-07
+build\korpus\dump\qwen4\code-dunkel\L13.bin: n=6200 heads=16 hd=72 (no error)
+  reader     rel_rms 4.916e-04  tokmin 0.999999203  worst head row 3.464e-03  shrink -1.88e-05
+  old        rel_rms 4.840e-04  tokmin 0.999999240  worst head row 3.234e-03  shrink -1.48e-05
+  numerics   rel_rms 4.417e-05  tokmin 0.999999996  worst head row 2.450e-04  shrink -3.13e-07
+  final      rel_rms 4.417e-05  tokmin 0.999999996  worst head row 2.450e-04  shrink -3.13e-07
+build\korpus\dump\qwen4\code-dunkel\L26.bin: n=6200 heads=16 hd=72 (no error)
+  reader     rel_rms 5.707e-04  tokmin 0.999993449  worst head row 1.198e-02  shrink -1.62e-05
+  old        rel_rms 5.563e-04  tokmin 0.999993889  worst head row 1.156e-02  shrink -1.07e-05
+  numerics   rel_rms 4.120e-05  tokmin 0.999999994  worst head row 3.538e-04  shrink -3.65e-07
+  final      rel_rms 4.120e-05  tokmin 0.999999994  worst head row 3.538e-04  shrink -3.65e-07
+
+== qwen4 fliesstext-klein
+build\korpus\dump\qwen4\fliesstext-klein\L0.bin: n=7600 heads=16 hd=72 (no error)
+  reader     rel_rms 1.744e-04  tokmin 0.999999787  worst head row 3.107e-03  shrink -2.28e-05
+  old        rel_rms 1.574e-04  tokmin 0.999999763  worst head row 3.038e-03  shrink -2.24e-05
+  numerics   rel_rms 1.826e-05  tokmin 0.999999998  worst head row 3.667e-04  shrink -6.05e-07
+  final      rel_rms 1.826e-05  tokmin 0.999999998  worst head row 3.667e-04  shrink -6.05e-07
+build\korpus\dump\qwen4\fliesstext-klein\L13.bin: n=7600 heads=16 hd=72 (no error)
+  reader     rel_rms 3.113e-04  tokmin 0.999999429  worst head row 2.833e-03  shrink -3.64e-05
+  old        rel_rms 3.047e-04  tokmin 0.999999402  worst head row 2.973e-03  shrink -3.43e-05
+  numerics   rel_rms 3.148e-05  tokmin 0.999999996  worst head row 3.630e-04  shrink -3.79e-07
+  final      rel_rms 3.148e-05  tokmin 0.999999996  worst head row 3.630e-04  shrink -3.79e-07
+build\korpus\dump\qwen4\fliesstext-klein\L26.bin: n=7600 heads=16 hd=72 (no error)
+  reader     rel_rms 5.959e-04  tokmin 0.999996673  worst head row 1.364e-02  shrink -2.15e-05
+  old        rel_rms 5.809e-04  tokmin 0.999996746  worst head row 1.348e-02  shrink -1.70e-05
+  numerics   rel_rms 4.338e-05  tokmin 0.999999995  worst head row 5.010e-04  shrink -8.84e-07
+  final      rel_rms 4.338e-05  tokmin 0.999999995  worst head row 5.010e-04  shrink -8.84e-07
+
+== qwen4 desktop-4k-b8192
+build\korpus\dump\qwen4\desktop-4k-b8192\L0.bin: n=32640 heads=16 hd=72 (no error)
+  reader     rel_rms 3.087e-04  tokmin 0.999999406  worst head row 3.688e-03  shrink -2.04e-04
+  old        rel_rms 3.085e-04  tokmin 0.999999415  worst head row 3.843e-03  shrink -2.02e-04
+  numerics   rel_rms 1.362e-05  tokmin 0.999999996  worst head row 2.627e-04  shrink -3.38e-07
+  final      rel_rms 1.362e-05  tokmin 0.999999996  worst head row 2.627e-04  shrink -3.38e-07
+build\korpus\dump\qwen4\desktop-4k-b8192\L13.bin: n=32640 heads=16 hd=72 (no error)
+  reader     rel_rms 4.876e-04  tokmin 0.999996449  worst head row 6.138e-03  shrink -8.07e-05
+  old        rel_rms 4.794e-04  tokmin 0.999996356  worst head row 6.221e-03  shrink -7.54e-05
+  numerics   rel_rms 3.995e-05  tokmin 0.999999996  worst head row 2.327e-04  shrink -6.26e-07
+  final      rel_rms 3.995e-05  tokmin 0.999999996  worst head row 2.327e-04  shrink -6.26e-07
+build\korpus\dump\qwen4\desktop-4k-b8192\L26.bin: n=32640 heads=16 hd=72 (no error)
+  reader     rel_rms 6.760e-04  tokmin 0.999995035  worst head row 1.660e-02  shrink -7.49e-05
+  old        rel_rms 6.646e-04  tokmin 0.999995001  worst head row 1.627e-02  shrink -6.90e-05
+  numerics   rel_rms 4.305e-05  tokmin 0.999999994  worst head row 4.787e-04  shrink -9.02e-07
+  final      rel_rms 4.305e-05  tokmin 0.999999994  worst head row 4.787e-04  shrink -9.02e-07
+
+== ornith einfarbig-grau
+build\korpus\dump\ornith\einfarbig-grau\L0.bin: n=4096 heads=16 hd=72 (no error)
+  reader     rel_rms 1.125e-04  tokmin 0.999999946  worst head row 2.056e-03  shrink -4.18e-05
+  old        rel_rms 1.075e-04  tokmin 0.999999940  worst head row 2.212e-03  shrink -3.67e-05
+  numerics   rel_rms 2.003e-05  tokmin 0.999999999  worst head row 1.933e-04  shrink -4.72e-07
+  final      rel_rms 2.003e-05  tokmin 0.999999999  worst head row 1.933e-04  shrink -4.72e-07
+build\korpus\dump\ornith\einfarbig-grau\L13.bin: n=4096 heads=16 hd=72 (no error)
+  reader     rel_rms 9.372e-05  tokmin 0.999999843  worst head row 1.652e-03  shrink -2.42e-05
+  old        rel_rms 9.156e-05  tokmin 0.999999823  worst head row 1.544e-03  shrink -2.25e-05
+  numerics   rel_rms 1.937e-05  tokmin 0.999999998  worst head row 1.267e-04  shrink -2.31e-07
+  final      rel_rms 1.937e-05  tokmin 0.999999998  worst head row 1.267e-04  shrink -2.31e-07
+build\korpus\dump\ornith\einfarbig-grau\L26.bin: n=4096 heads=16 hd=72 (no error)
+  reader     rel_rms 2.319e-04  tokmin 0.999999640  worst head row 3.192e-03  shrink -2.48e-05
+  old        rel_rms 2.263e-04  tokmin 0.999999630  worst head row 3.188e-03  shrink -2.13e-05
+  numerics   rel_rms 2.594e-05  tokmin 0.999999998  worst head row 2.466e-04  shrink -2.58e-07
+  final      rel_rms 2.594e-05  tokmin 0.999999998  worst head row 2.466e-04  shrink -2.58e-07
+
+== ornith punkt-auf-weiss
+build\korpus\dump\ornith\punkt-auf-weiss\L0.bin: n=4096 heads=16 hd=72 (no error)
+  reader     rel_rms 8.057e-05  tokmin 0.999999974  worst head row 1.656e-03  shrink -4.23e-05
+  old        rel_rms 7.835e-05  tokmin 0.999999980  worst head row 1.735e-03  shrink -3.69e-05
+  numerics   rel_rms 1.671e-05  tokmin 0.999999999  worst head row 3.316e-04  shrink -4.29e-07
+  final      rel_rms 1.671e-05  tokmin 0.999999999  worst head row 3.316e-04  shrink -4.29e-07
+build\korpus\dump\ornith\punkt-auf-weiss\L13.bin: n=4096 heads=16 hd=72 (no error)
+  reader     rel_rms 1.456e-04  tokmin 0.999999744  worst head row 1.670e-03  shrink -2.49e-05
+  old        rel_rms 1.424e-04  tokmin 0.999999820  worst head row 1.471e-03  shrink -2.30e-05
+  numerics   rel_rms 2.342e-05  tokmin 0.999999998  worst head row 1.783e-04  shrink -3.50e-07
+  final      rel_rms 2.342e-05  tokmin 0.999999998  worst head row 1.783e-04  shrink -3.50e-07
+build\korpus\dump\ornith\punkt-auf-weiss\L26.bin: n=4096 heads=16 hd=72 (no error)
+  reader     rel_rms 2.825e-04  tokmin 0.999999134  worst head row 4.113e-03  shrink -2.18e-05
+  old        rel_rms 2.759e-04  tokmin 0.999999136  worst head row 3.647e-03  shrink -1.68e-05
+  numerics   rel_rms 2.897e-05  tokmin 0.999999996  worst head row 2.128e-04  shrink -5.20e-07
+  final      rel_rms 2.897e-05  tokmin 0.999999996  worst head row 2.128e-04  shrink -5.20e-07
+
+== ornith tabelle
+build\korpus\dump\ornith\tabelle\L0.bin: n=5456 heads=16 hd=72 (no error)
+  reader     rel_rms 1.716e-04  tokmin 0.999999379  worst head row 2.613e-03  shrink -3.57e-05
+  old        rel_rms 1.627e-04  tokmin 0.999999365  worst head row 2.643e-03  shrink -3.35e-05
+  numerics   rel_rms 1.839e-05  tokmin 0.999999998  worst head row 2.092e-04  shrink -4.72e-07
+  final      rel_rms 1.839e-05  tokmin 0.999999998  worst head row 2.092e-04  shrink -4.72e-07
+build\korpus\dump\ornith\tabelle\L13.bin: n=5456 heads=16 hd=72 (no error)
+  reader     rel_rms 3.764e-04  tokmin 0.999999501  worst head row 2.517e-03  shrink -2.02e-05
+  old        rel_rms 3.688e-04  tokmin 0.999999578  worst head row 2.545e-03  shrink -1.77e-05
+  numerics   rel_rms 3.358e-05  tokmin 0.999999997  worst head row 2.186e-04  shrink -4.12e-07
+  final      rel_rms 3.358e-05  tokmin 0.999999997  worst head row 2.186e-04  shrink -4.12e-07
+build\korpus\dump\ornith\tabelle\L26.bin: n=5456 heads=16 hd=72 (no error)
+  reader     rel_rms 6.499e-04  tokmin 0.999996293  worst head row 1.060e-02  shrink -1.24e-05
+  old        rel_rms 6.381e-04  tokmin 0.999996476  worst head row 1.026e-02  shrink -7.43e-06
+  numerics   rel_rms 4.764e-05  tokmin 0.999999993  worst head row 3.489e-04  shrink -6.44e-07
+  final      rel_rms 4.764e-05  tokmin 0.999999993  worst head row 3.489e-04  shrink -6.44e-07
+
+== ornith desktop-1080p
+build\korpus\dump\ornith\desktop-1080p\L0.bin: n=8160 heads=16 hd=72 (no error)
+  reader     rel_rms 1.557e-04  tokmin 0.999999755  worst head row 3.184e-03  shrink -4.62e-05
+  old        rel_rms 1.479e-04  tokmin 0.999999753  worst head row 3.257e-03  shrink -4.26e-05
+  numerics   rel_rms 1.728e-05  tokmin 0.999999998  worst head row 3.115e-04  shrink -4.83e-07
+  final      rel_rms 1.728e-05  tokmin 0.999999998  worst head row 3.115e-04  shrink -4.83e-07
+build\korpus\dump\ornith\desktop-1080p\L13.bin: n=8160 heads=16 hd=72 (no error)
+  reader     rel_rms 4.367e-04  tokmin 0.999999229  worst head row 2.972e-03  shrink -2.26e-05
+  old        rel_rms 4.288e-04  tokmin 0.999999240  worst head row 2.954e-03  shrink -1.84e-05
+  numerics   rel_rms 3.909e-05  tokmin 0.999999994  worst head row 2.446e-04  shrink -5.07e-07
+  final      rel_rms 3.909e-05  tokmin 0.999999994  worst head row 2.446e-04  shrink -5.07e-07
+build\korpus\dump\ornith\desktop-1080p\L26.bin: n=8160 heads=16 hd=72 (no error)
+  reader     rel_rms 5.620e-04  tokmin 0.999997633  worst head row 9.588e-03  shrink -1.77e-05
+  old        rel_rms 5.481e-04  tokmin 0.999997778  worst head row 9.238e-03  shrink -1.12e-05
+  numerics   rel_rms 4.307e-05  tokmin 0.999999994  worst head row 4.047e-04  shrink -7.83e-07
+  final      rel_rms 4.307e-05  tokmin 0.999999994  worst head row 4.047e-04  shrink -7.83e-07
+
+== ornith desktop-4k-b4096
+build\korpus\dump\ornith\desktop-4k-b4096\L0.bin: n=16320 heads=16 hd=72 (no error)
+  reader     rel_rms 1.690e-04  tokmin 0.999999668  worst head row 2.321e-03  shrink -1.08e-04
+  old        rel_rms 1.708e-04  tokmin 0.999999742  worst head row 2.497e-03  shrink -1.04e-04
+  numerics   rel_rms 1.211e-05  tokmin 0.999999998  worst head row 2.143e-04  shrink -4.20e-07
+  final      rel_rms 1.211e-05  tokmin 0.999999998  worst head row 2.143e-04  shrink -4.20e-07
+build\korpus\dump\ornith\desktop-4k-b4096\L13.bin: n=16320 heads=16 hd=72 (no error)
+  reader     rel_rms 3.916e-04  tokmin 0.999998959  worst head row 3.977e-03  shrink -4.84e-05
+  old        rel_rms 3.851e-04  tokmin 0.999998947  worst head row 4.015e-03  shrink -4.49e-05
+  numerics   rel_rms 3.490e-05  tokmin 0.999999996  worst head row 1.965e-04  shrink -4.52e-07
+  final      rel_rms 3.490e-05  tokmin 0.999999996  worst head row 1.965e-04  shrink -4.52e-07
+build\korpus\dump\ornith\desktop-4k-b4096\L26.bin: n=16320 heads=16 hd=72 (no error)
+  reader     rel_rms 5.682e-04  tokmin 0.999997008  worst head row 1.381e-02  shrink -3.47e-05
+  old        rel_rms 5.570e-04  tokmin 0.999997153  worst head row 1.367e-02  shrink -2.89e-05
+  numerics   rel_rms 4.059e-05  tokmin 0.999999994  worst head row 3.333e-04  shrink -6.77e-07
+  final      rel_rms 4.059e-05  tokmin 0.999999994  worst head row 3.333e-04  shrink -6.77e-07
+

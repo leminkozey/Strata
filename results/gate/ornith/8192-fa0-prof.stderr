@@ -1,0 +1,11 @@
+strata-vision: own tower (qwen3vl_merger, 27 layers, width 1152) loaded in 0.6 s, on the GPU
+vit-prof N=16384: patch-matrix 21.45, patch-embed 32.53, ln+qkv 158.77, attention 3959.54 (S product 3249.01, softmax 702.22), o-proj 39.02, ffn 222.44, merger 5.75, copy-out 6.33 ms
+strata-vision: warmed up at 4096 image tokens in 4.5 s, 1156 MiB of GPU memory
+vit-prof: read + decode + prepare 74.62 ms
+vit-prof N=32768: patch-matrix 48.76, patch-embed 2.94, ln+qkv 224.62, attention 10158.45 (S product 4592.42, softmax 5498.63), o-proj 80.19, ffn 447.63, merger 11.08, copy-out 12.26 ms
+vit-prof: read + decode + prepare 71.89 ms
+vit-prof N=32768: patch-matrix 36.58, patch-embed 3.41, ln+qkv 225.40, attention 10158.83 (S product 4588.60, softmax 5500.98), o-proj 80.04, ffn 446.69, merger 10.92, copy-out 11.99 ms
+vit-prof: read + decode + prepare 72.02 ms
+vit-prof N=32768: patch-matrix 34.87, patch-embed 2.93, ln+qkv 225.66, attention 10156.64 (S product 4587.39, softmax 5502.68), o-proj 80.87, ffn 448.18, merger 11.49, copy-out 12.90 ms
+vit-prof: read + decode + prepare 73.20 ms
+vit-prof N=32768: patch-matrix 34.33, patch-embed 3.45, ln+qkv 224.88, attention 10162.12 (S product 4597.93, softmax 5496.16), o-proj 80.31, ffn 448.03, merger 11.01, copy-out 13.75 ms

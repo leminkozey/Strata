@@ -1,0 +1,49 @@
+nvcc -O3 -std=c++17 -arch=sm_86 -Xptxas -v -c terminal/tools/vision/own/test_cuda_attention.cu (f60ce7a95)
+ptxas info    : Compiling entry function '_ZN10strata_vit9cuda_attn9attentionILi96EEEvPKtS3_S3_Pfiii' for 'sm_86'
+ptxas info    : Function properties for _ZN10strata_vit9cuda_attn9attentionILi96EEEvPKtS3_S3_Pfiii
+    24 bytes stack frame, 36 bytes spill stores, 48 bytes spill loads
+ptxas info    : Used 128 registers, used 1 barriers, 24 bytes cumulative stack size, 26624 bytes smem, 396 bytes cmem[0]
+ptxas info    : Compiling entry function '_ZN10strata_vit9cuda_attn9attentionILi88EEEvPKtS3_S3_Pfiii' for 'sm_86'
+ptxas info    : Function properties for _ZN10strata_vit9cuda_attn9attentionILi88EEEvPKtS3_S3_Pfiii
+    8 bytes stack frame, 8 bytes spill stores, 16 bytes spill loads
+ptxas info    : Used 128 registers, used 1 barriers, 8 bytes cumulative stack size, 26624 bytes smem, 396 bytes cmem[0]
+ptxas info    : Compiling entry function '_ZN10strata_vit9cuda_attn9attentionILi80EEEvPKtS3_S3_Pfiii' for 'sm_86'
+ptxas info    : Function properties for _ZN10strata_vit9cuda_attn9attentionILi80EEEvPKtS3_S3_Pfiii
+    8 bytes stack frame, 4 bytes spill stores, 4 bytes spill loads
+ptxas info    : Used 128 registers, used 1 barriers, 8 bytes cumulative stack size, 22528 bytes smem, 396 bytes cmem[0]
+ptxas info    : Compiling entry function '_ZN10strata_vit9cuda_attn9attentionILi72EEEvPKtS3_S3_Pfiii' for 'sm_86'
+ptxas info    : Function properties for _ZN10strata_vit9cuda_attn9attentionILi72EEEvPKtS3_S3_Pfiii
+    8 bytes stack frame, 8 bytes spill stores, 12 bytes spill loads
+ptxas info    : Used 128 registers, used 1 barriers, 8 bytes cumulative stack size, 22528 bytes smem, 396 bytes cmem[0]
+ptxas info    : Compiling entry function '_ZN10strata_vit9cuda_attn9attentionILi64EEEvPKtS3_S3_Pfiii' for 'sm_86'
+ptxas info    : Function properties for _ZN10strata_vit9cuda_attn9attentionILi64EEEvPKtS3_S3_Pfiii
+    24 bytes stack frame, 20 bytes spill stores, 32 bytes spill loads
+ptxas info    : Used 128 registers, used 1 barriers, 24 bytes cumulative stack size, 18432 bytes smem, 396 bytes cmem[0]
+ptxas info    : Compiling entry function '_ZN10strata_vit9cuda_attn9attentionILi56EEEvPKtS3_S3_Pfiii' for 'sm_86'
+ptxas info    : Function properties for _ZN10strata_vit9cuda_attn9attentionILi56EEEvPKtS3_S3_Pfiii
+    40 bytes stack frame, 32 bytes spill stores, 44 bytes spill loads
+ptxas info    : Used 128 registers, used 1 barriers, 40 bytes cumulative stack size, 18432 bytes smem, 396 bytes cmem[0]
+ptxas info    : Compiling entry function '_ZN10strata_vit9cuda_attn9attentionILi48EEEvPKtS3_S3_Pfiii' for 'sm_86'
+ptxas info    : Function properties for _ZN10strata_vit9cuda_attn9attentionILi48EEEvPKtS3_S3_Pfiii
+    16 bytes stack frame, 12 bytes spill stores, 24 bytes spill loads
+ptxas info    : Used 128 registers, used 1 barriers, 16 bytes cumulative stack size, 14336 bytes smem, 396 bytes cmem[0]
+ptxas info    : Compiling entry function '_ZN10strata_vit9cuda_attn9attentionILi40EEEvPKtS3_S3_Pfiii' for 'sm_86'
+ptxas info    : Function properties for _ZN10strata_vit9cuda_attn9attentionILi40EEEvPKtS3_S3_Pfiii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 128 registers, used 1 barriers, 14336 bytes smem, 396 bytes cmem[0]
+ptxas info    : Compiling entry function '_ZN10strata_vit9cuda_attn9attentionILi32EEEvPKtS3_S3_Pfiii' for 'sm_86'
+ptxas info    : Function properties for _ZN10strata_vit9cuda_attn9attentionILi32EEEvPKtS3_S3_Pfiii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 124 registers, used 1 barriers, 10240 bytes smem, 396 bytes cmem[0]
+ptxas info    : Compiling entry function '_ZN10strata_vit9cuda_attn9attentionILi24EEEvPKtS3_S3_Pfiii' for 'sm_86'
+ptxas info    : Function properties for _ZN10strata_vit9cuda_attn9attentionILi24EEEvPKtS3_S3_Pfiii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 106 registers, used 1 barriers, 10240 bytes smem, 396 bytes cmem[0]
+ptxas info    : Compiling entry function '_ZN10strata_vit9cuda_attn9attentionILi16EEEvPKtS3_S3_Pfiii' for 'sm_86'
+ptxas info    : Function properties for _ZN10strata_vit9cuda_attn9attentionILi16EEEvPKtS3_S3_Pfiii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 91 registers, used 1 barriers, 6144 bytes smem, 396 bytes cmem[0]
+ptxas info    : Compiling entry function '_ZN10strata_vit9cuda_attn9attentionILi8EEEvPKtS3_S3_Pfiii' for 'sm_86'
+ptxas info    : Function properties for _ZN10strata_vit9cuda_attn9attentionILi8EEEvPKtS3_S3_Pfiii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 66 registers, used 1 barriers, 6144 bytes smem, 396 bytes cmem[0]

@@ -1,0 +1,226 @@
+{
+ "ui-hell": {
+  "tokens": 1260,
+  "nx": 45,
+  "ny": 28,
+  "ms": [
+   201.0
+  ]
+ },
+ "ui-dunkel": {
+  "tokens": 1260,
+  "nx": 45,
+  "ny": 28,
+  "ms": [
+   201.0
+  ]
+ },
+ "code-dunkel": {
+  "tokens": 1550,
+  "nx": 50,
+  "ny": 31,
+  "ms": [
+   269.0
+  ]
+ },
+ "code-hell": {
+  "tokens": 1000,
+  "nx": 40,
+  "ny": 25,
+  "ms": [
+   143.0
+  ]
+ },
+ "tabelle": {
+  "tokens": 1364,
+  "nx": 44,
+  "ny": 31,
+  "ms": [
+   228.0
+  ]
+ },
+ "diagramm": {
+  "tokens": 950,
+  "nx": 38,
+  "ny": 25,
+  "ms": [
+   132.0
+  ]
+ },
+ "fliesstext-klein": {
+  "tokens": 1900,
+  "nx": 50,
+  "ny": 38,
+  "ms": [
+   321.0
+  ]
+ },
+ "szene-verlauf": {
+  "tokens": 1536,
+  "nx": 48,
+  "ny": 32,
+  "ms": [
+   262.0
+  ]
+ },
+ "rauschflecken": {
+  "tokens": 1024,
+  "nx": 32,
+  "ny": 32,
+  "ms": [
+   164.0
+  ]
+ },
+ "formen": {
+  "tokens": 768,
+  "nx": 32,
+  "ny": 24,
+  "ms": [
+   105.0
+  ]
+ },
+ "einfarbig-grau": {
+  "tokens": 1024,
+  "nx": 32,
+  "ny": 32,
+  "ms": [
+   144.0
+  ]
+ },
+ "einfarbig-weiss": {
+  "tokens": 475,
+  "nx": 25,
+  "ny": 19,
+  "ms": [
+   60.0
+  ]
+ },
+ "schach-32": {
+  "tokens": 1024,
+  "nx": 32,
+  "ny": 32,
+  "ms": [
+   145.0
+  ]
+ },
+ "schach-8": {
+  "tokens": 1024,
+  "nx": 32,
+  "ny": 32,
+  "ms": [
+   145.0
+  ]
+ },
+ "streifen-16": {
+  "tokens": 920,
+  "nx": 40,
+  "ny": 23,
+  "ms": [
+   128.0
+  ]
+ },
+ "winzig-64": {
+  "tokens": 9,
+  "nx": 3,
+  "ny": 3,
+  "ms": [
+   5.0
+  ]
+ },
+ "klein-200x120": {
+  "tokens": 24,
+  "nx": 6,
+  "ny": 4,
+  "ms": [
+   6.0
+  ]
+ },
+ "breit-3000x300": {
+  "tokens": 846,
+  "nx": 94,
+  "ny": 9,
+  "ms": [
+   127.0
+  ]
+ },
+ "hoch-300x3000": {
+  "tokens": 846,
+  "nx": 9,
+  "ny": 94,
+  "ms": [
+   130.0
+  ]
+ },
+ "desktop-1080p": {
+  "tokens": 2040,
+  "nx": 60,
+  "ny": 34,
+  "ms": [
+   368.0
+  ]
+ },
+ "desktop-4k-b4096": {
+  "tokens": 4080,
+  "nx": 85,
+  "ny": 48,
+  "ms": [
+   1116.0
+  ]
+ },
+ "szene-jpeg-q15": {
+  "tokens": 1200,
+  "nx": 40,
+  "ny": 30,
+  "ms": [
+   179.0
+  ]
+ },
+ "rauschen": {
+  "tokens": 576,
+  "nx": 24,
+  "ny": 24,
+  "ms": [
+   84.0
+  ]
+ },
+ "dunkel-kontrastarm": {
+  "tokens": 768,
+  "nx": 32,
+  "ny": 24,
+  "ms": [
+   105.0
+  ]
+ },
+ "punkt-auf-weiss": {
+  "tokens": 1024,
+  "nx": 32,
+  "ny": 32,
+  "ms": [
+   144.0
+  ]
+ },
+ "farbbalken": {
+  "tokens": 920,
+  "nx": 40,
+  "ny": 23,
+  "ms": [
+   127.0
+  ]
+ },
+ "dokument-2048": {
+  "tokens": 4096,
+  "nx": 64,
+  "ny": 64,
+  "ms": [
+   969.0
+  ]
+ },
+ "desktop-4k-b8192": {
+  "tokens": 8160,
+  "nx": 120,
+  "ny": 68,
+  "ms": [
+   3053.0
+  ]
+ }
+}

@@ -1,0 +1,5 @@
+ELF file    1: strata-vision.1.sm_75.cubin
+ELF file    2: strata-vision.2.sm_86.cubin
+ELF file    3: strata-vision.3.sm_89.cubin
+PTX file    1: strata-vision.1.sm_120.ptx
+ELF file    4: strata-vision.4.sm_120.cubin

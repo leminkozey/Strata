@@ -1,0 +1,18 @@
+qwen4 1024 cpu-vs-fa0 n=1024 nx=32 ny=32 dim=2048 global=0.999992 tokmin=0.997839 tokmean=0.999996 maxabs=0.031165 rel_rms=0.00393
+qwen4 1024 cpu-vs-fa1 n=1024 nx=32 ny=32 dim=2048 global=0.999999 tokmin=0.999945 tokmean=0.999999 maxabs=0.0052757 rel_rms=0.001547
+qwen4 1080p cpu-vs-fa0 n=2040 nx=60 ny=34 dim=2048 global=0.999998 tokmin=0.999622 tokmean=0.999998 maxabs=0.0077033 rel_rms=0.0019259
+qwen4 1080p cpu-vs-fa1 n=2040 nx=60 ny=34 dim=2048 global=0.999998 tokmin=0.999229 tokmean=0.999999 maxabs=0.015081 rel_rms=0.0022125
+qwen4 4096 cpu-vs-fa0 n=4096 nx=64 ny=64 dim=2048 global=0.999995 tokmin=0.997371 tokmean=0.999997 maxabs=0.059057 rel_rms=0.0030565
+qwen4 4096 cpu-vs-fa1 n=4096 nx=64 ny=64 dim=2048 global=0.999997 tokmin=0.997744 tokmean=0.999999 maxabs=0.054349 rel_rms=0.0024242
+qwen4 8192 cpu-vs-fa0 n=8192 nx=128 ny=64 dim=2048 global=0.999996 tokmin=0.997455 tokmean=0.999998 maxabs=0.065013 rel_rms=0.0029518
+qwen4 8192 cpu-vs-fa1 n=8192 nx=128 ny=64 dim=2048 global=0.999998 tokmin=0.999009 tokmean=0.999999 maxabs=0.034896 rel_rms=0.001898
+qwen4 16384 keine CPU-Referenz
+ornith 1024 cpu-vs-fa0 n=1024 nx=32 ny=32 dim=2048 global=0.998942 tokmin=0.460082 tokmean=0.999409 maxabs=0.46141 rel_rms=0.046019
+ornith 1024 cpu-vs-fa1 n=1024 nx=32 ny=32 dim=2048 global=0.999997 tokmin=0.999732 tokmean=0.999999 maxabs=0.022516 rel_rms=0.0024018
+ornith 1080p cpu-vs-fa0 n=2040 nx=60 ny=34 dim=2048 global=0.999996 tokmin=0.999763 tokmean=0.999998 maxabs=0.020934 rel_rms=0.0028571
+ornith 1080p cpu-vs-fa1 n=2040 nx=60 ny=34 dim=2048 global=0.999998 tokmin=0.999819 tokmean=0.999999 maxabs=0.017334 rel_rms=0.001872
+ornith 4096 cpu-vs-fa0 n=4096 nx=64 ny=64 dim=2048 global=0.999995 tokmin=0.998373 tokmean=0.999997 maxabs=0.053599 rel_rms=0.0030978
+ornith 4096 cpu-vs-fa1 n=4096 nx=64 ny=64 dim=2048 global=0.999998 tokmin=0.998568 tokmean=0.999999 maxabs=0.016982 rel_rms=0.0019022
+ornith 8192 cpu-vs-fa0 n=8192 nx=128 ny=64 dim=2048 global=0.999994 tokmin=0.999001 tokmean=0.999996 maxabs=0.049593 rel_rms=0.0034744
+ornith 8192 cpu-vs-fa1 n=8192 nx=128 ny=64 dim=2048 global=0.999992 tokmin=0.994104 tokmean=0.999997 maxabs=0.10496 rel_rms=0.0039809
+ornith 16384 keine CPU-Referenz

@@ -1,0 +1,12 @@
+vit-fa: fused attention on (CUDA sm80 MMA)
+strata-vision: own tower (qwen3vl_merger, 27 layers, width 1152) loaded in 0.5 s, on the GPU
+vit-prof N=16384: patch-matrix 20.50, patch-embed 34.31, ln+qkv 161.82, attention 522.94 (S product 0.00, softmax 0.00), o-proj 38.21, ffn 219.10, merger 5.69, copy-out 6.27 ms
+strata-vision: warmed up at 4096 image tokens in 1.0 s, 1124 MiB of GPU memory
+vit-prof: read + decode + prepare 146.37 ms
+vit-prof N=65536: patch-matrix 68.76, patch-embed 6.18, ln+qkv 441.77, attention 8435.55 (S product 0.00, softmax 0.00), o-proj 178.85, ffn 882.52, merger 21.51, copy-out 27.71 ms
+vit-prof: read + decode + prepare 143.90 ms
+vit-prof N=65536: patch-matrix 68.41, patch-embed 6.16, ln+qkv 441.97, attention 8434.21 (S product 0.00, softmax 0.00), o-proj 161.08, ffn 883.84, merger 21.99, copy-out 24.08 ms
+vit-prof: read + decode + prepare 140.41 ms
+vit-prof N=65536: patch-matrix 67.76, patch-embed 6.19, ln+qkv 442.35, attention 8428.89 (S product 0.00, softmax 0.00), o-proj 161.66, ffn 884.55, merger 21.58, copy-out 24.53 ms
+vit-prof: read + decode + prepare 141.20 ms
+vit-prof N=65536: patch-matrix 70.65, patch-embed 5.62, ln+qkv 441.99, attention 8428.80 (S product 0.00, softmax 0.00), o-proj 160.62, ffn 883.18, merger 21.99, copy-out 24.37 ms

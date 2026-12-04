@@ -1,0 +1,142 @@
+[
+ {
+  "name": "ui-hell",
+  "file": "build\\korpus\\bilder\\ui-hell.png",
+  "budget": 4096
+ },
+ {
+  "name": "ui-dunkel",
+  "file": "build\\korpus\\bilder\\ui-dunkel.png",
+  "budget": 4096
+ },
+ {
+  "name": "code-dunkel",
+  "file": "build\\korpus\\bilder\\code-dunkel.png",
+  "budget": 4096
+ },
+ {
+  "name": "code-hell",
+  "file": "build\\korpus\\bilder\\code-hell.png",
+  "budget": 4096
+ },
+ {
+  "name": "tabelle",
+  "file": "build\\korpus\\bilder\\tabelle.png",
+  "budget": 4096
+ },
+ {
+  "name": "diagramm",
+  "file": "build\\korpus\\bilder\\diagramm.png",
+  "budget": 4096
+ },
+ {
+  "name": "fliesstext-klein",
+  "file": "build\\korpus\\bilder\\fliesstext-klein.png",
+  "budget": 4096
+ },
+ {
+  "name": "szene-verlauf",
+  "file": "build\\korpus\\bilder\\szene-verlauf.png",
+  "budget": 4096
+ },
+ {
+  "name": "rauschflecken",
+  "file": "build\\korpus\\bilder\\rauschflecken.png",
+  "budget": 4096
+ },
+ {
+  "name": "formen",
+  "file": "build\\korpus\\bilder\\formen.png",
+  "budget": 4096
+ },
+ {
+  "name": "einfarbig-grau",
+  "file": "build\\korpus\\bilder\\einfarbig-grau.png",
+  "budget": 4096
+ },
+ {
+  "name": "einfarbig-weiss",
+  "file": "build\\korpus\\bilder\\einfarbig-weiss.png",
+  "budget": 4096
+ },
+ {
+  "name": "schach-32",
+  "file": "build\\korpus\\bilder\\schach-32.png",
+  "budget": 4096
+ },
+ {
+  "name": "schach-8",
+  "file": "build\\korpus\\bilder\\schach-8.png",
+  "budget": 4096
+ },
+ {
+  "name": "streifen-16",
+  "file": "build\\korpus\\bilder\\streifen-16.png",
+  "budget": 4096
+ },
+ {
+  "name": "winzig-64",
+  "file": "build\\korpus\\bilder\\winzig-64.png",
+  "budget": 4096
+ },
+ {
+  "name": "klein-200x120",
+  "file": "build\\korpus\\bilder\\klein-200x120.png",
+  "budget": 4096
+ },
+ {
+  "name": "breit-3000x300",
+  "file": "build\\korpus\\bilder\\breit-3000x300.png",
+  "budget": 4096
+ },
+ {
+  "name": "hoch-300x3000",
+  "file": "build\\korpus\\bilder\\hoch-300x3000.png",
+  "budget": 4096
+ },
+ {
+  "name": "desktop-1080p",
+  "file": "build\\korpus\\bilder\\desktop-1080p.png",
+  "budget": 4096
+ },
+ {
+  "name": "desktop-4k-b4096",
+  "file": "build\\korpus\\bilder\\desktop-4k-b4096.png",
+  "budget": 4096
+ },
+ {
+  "name": "desktop-4k-b8192",
+  "file": "build\\korpus\\bilder\\desktop-4k-b4096.png",
+  "budget": 8192
+ },
+ {
+  "name": "szene-jpeg-q15",
+  "file": "build\\korpus\\bilder\\szene-jpeg-q15.jpg",
+  "budget": 4096
+ },
+ {
+  "name": "rauschen",
+  "file": "build\\korpus\\bilder\\rauschen.png",
+  "budget": 4096
+ },
+ {
+  "name": "dunkel-kontrastarm",
+  "file": "build\\korpus\\bilder\\dunkel-kontrastarm.png",
+  "budget": 4096
+ },
+ {
+  "name": "punkt-auf-weiss",
+  "file": "build\\korpus\\bilder\\punkt-auf-weiss.png",
+  "budget": 4096
+ },
+ {
+  "name": "farbbalken",
+  "file": "build\\korpus\\bilder\\farbbalken.png",
+  "budget": 4096
+ },
+ {
+  "name": "dokument-2048",
+  "file": "build\\korpus\\bilder\\dokument-2048.png",
+  "budget": 4096
+ }
+]
